@@ -5,7 +5,7 @@ En cada clip, los últimos 3 segundos van sin voz (solo música).
 
 | # | Escena | 0–4 s | 4–8 s | 8–12 s | 12–15 s |
 |---|---|---|---|---|---|
-| 1 | Despertar en la cuna | ¡Buenos días! Soy Bebé Burbu. | Y él es Pío, mi amigo. | ¡Vamos a cantar! | (saludan) |
+| 1 | Despertar en la cuna | ¡Buenos días! Soy Baby Burbu. | Y él es Pío, mi amigo. | ¡Vamos a cantar! | (saludan) |
 | 2 | Baño – cepillo I | ¡Hora de cepillar los dientes! | Un poquito de pasta. | Arriba y abajo. | (sigue cepillando) |
 | 3 | Baño – cepillo II | De lado a lado. | ¡Chao, bichitos del azúcar! | Agua y ¡listo! | (sonrisa limpia) |
 | 4 | Jardín – arenero | ¡A jugar en el jardín! | Arena por aquí, arena por allá. | ¡Uy! Manitos sucias. | (Pío mira) |
