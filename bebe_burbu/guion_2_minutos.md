@@ -1,4 +1,4 @@
-# Bebé Burbu – "Un día feliz" (2 minutos, 8 clips de 15 s)
+# Baby Burbu – "Un día feliz" (2 minutos, 8 clips de 15 s)
 
 Voz: niño o niña de unos 6 años, cantando alegre. Música: ukelele y xilófono, unos 105 BPM.
 En cada clip, los últimos 3 segundos van sin voz (solo música).
@@ -18,3 +18,8 @@ En cada clip, los últimos 3 segundos van sin voz (solo música).
 1. Graba cada frase con el celular, en un lugar silencioso.
 2. En CapCut: pon el clip, baja el volumen original a 0 % y agrega tu grabación en el mismo segundo.
 3. Agrega una música infantil sin derechos (Biblioteca de audio de YouTube) al 20–30 %.
+
+## Para generar los clips en una nueva sesión
+- Referencias de personajes: `referencias/ref_burbu.jpg` (Baby Burbu) y `referencias/ref_pio.jpg` (Pío). Subirlas a Canva y usarlas en cada clip.
+- Estilo: caricatura 3D preescolar, colores brillantes, Burbu con pijama azul claro de burbujas.
+- Al final: poner `intro_baby_burbu.mp4` (5 s) al inicio y unir los 8 clips en orden.
